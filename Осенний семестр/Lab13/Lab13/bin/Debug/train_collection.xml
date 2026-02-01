@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<ArrayOfTrain xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Train Manufacturer="Siemens" Year="2020" MaxSpeed="160">
+    <TrainNumber>123</TrainNumber>
+    <LocomotivePower>5000</LocomotivePower>
+    <Wagons>
+      <Wagon>
+        <Capacity>80</Capacity>
+        <WagonType>Platzkart</WagonType>
+        <WagonNumber>1</WagonNumber>
+      </Wagon>
+    </Wagons>
+  </Train>
+  <Train xsi:type="Express" Manufacturer="Alstom" Year="2022" MaxSpeed="250">
+    <TrainNumber>777</TrainNumber>
+    <LocomotivePower>8000</LocomotivePower>
+    <Wagons>
+      <Wagon>
+        <Capacity>70</Capacity>
+        <WagonType>Business</WagonType>
+        <WagonNumber>1</WagonNumber>
+      </Wagon>
+    </Wagons>
+    <HasWifi>true</HasWifi>
+    <HasRestaurant>true</HasRestaurant>
+    <Route>Minsk-Moscow</Route>
+  </Train>
+  <Train xsi:type="Express" Manufacturer="Bombardier" Year="2021" MaxSpeed="220">
+    <TrainNumber>555</TrainNumber>
+    <LocomotivePower>7500</LocomotivePower>
+    <Wagons>
+      <Wagon>
+        <Capacity>60</Capacity>
+        <WagonType>Economy</WagonType>
+        <WagonNumber>1</WagonNumber>
+      </Wagon>
+    </Wagons>
+    <HasWifi>true</HasWifi>
+    <HasRestaurant>false</HasRestaurant>
+    <Route>Berlin-Paris</Route>
+  </Train>
+</ArrayOfTrain>

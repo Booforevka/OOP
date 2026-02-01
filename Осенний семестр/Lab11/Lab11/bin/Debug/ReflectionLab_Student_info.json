@@ -1,0 +1,29 @@
+{
+  "ClassName": "ReflectionLab.Student",
+  "AssemblyName": "Lab11",
+  "HasPublicConstructors": true,
+  "PublicMethods": [
+    "String get_Name()",
+    "Void set_Name(String value)",
+    "Int32 get_Age()",
+    "Void set_Age(Int32 value)",
+    "Double get_GPA()",
+    "Void set_GPA(Double value)",
+    "Void Study(String subject)",
+    "Double CalculateAverageGrade(Int32 courses)",
+    "String GetInfo()",
+    "Int32 CompareTo(Student other)",
+    "String ToString()",
+    "Boolean Equals(Object obj)",
+    "Int32 GetHashCode()",
+    "Type GetType()"
+  ],
+  "FieldsAndProperties": [
+    "Property: String Name",
+    "Property: Int32 Age",
+    "Property: Double GPA"
+  ],
+  "Interfaces": [
+    "IComparable\u00601"
+  ]
+}

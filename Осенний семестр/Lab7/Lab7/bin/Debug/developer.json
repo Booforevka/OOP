@@ -1,0 +1,22 @@
+[
+  {
+    "FullName": "Иванов Иван",
+    "Id": 32,
+    "Department": "Frontend"
+  },
+  {
+    "FullName": "Петров Петр",
+    "Id": 53,
+    "Department": "Backend"
+  },
+  {
+    "FullName": "Сидорова Анна",
+    "Id": 12,
+    "Department": "DevOps"
+  },
+  {
+    "FullName": "Смирнов Олег",
+    "Id": 104,
+    "Department": "QA"
+  }
+]

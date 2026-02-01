@@ -1,0 +1,8 @@
+D:\Уник\Лабы\ООП\Lab14\Lab14\bin\Debug\Lab14.exe.config
+D:\Уник\Лабы\ООП\Lab14\Lab14\bin\Debug\Lab14.exe
+D:\Уник\Лабы\ООП\Lab14\Lab14\bin\Debug\Lab14.pdb
+D:\Уник\Лабы\ООП\Lab14\Lab14\obj\Debug\Lab14.csproj.AssemblyReference.cache
+D:\Уник\Лабы\ООП\Lab14\Lab14\obj\Debug\Lab14.csproj.CoreCompileInputs.cache
+D:\Уник\Лабы\ООП\Lab14\Lab14\obj\Debug\Lab14.exe
+D:\Уник\Лабы\ООП\Lab14\Lab14\obj\Debug\Lab14.pdb
+D:\Уник\Лабы\ООП\Lab14\Lab14\obj\Debug\Lab14.exe.config

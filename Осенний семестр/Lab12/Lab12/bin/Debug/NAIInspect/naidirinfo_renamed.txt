@@ -1,0 +1,14 @@
+﻿Информация о диске: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+Дата создания отчета: 27.11.2025 11:56:33
+
+Файлы и папки 
+
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\Lab12.exe
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\Lab12.exe.config
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\Lab12.pdb
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive.zip
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\nailogfile.txt
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\System.Shim.dll
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\test_file.txt

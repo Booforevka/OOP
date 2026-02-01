@@ -1,0 +1,10 @@
+D:\Уник\Лабы\ООП\Lab12\Lab12\obj\Debug\Lab12.csproj.AssemblyReference.cache
+D:\Уник\Лабы\ООП\Lab12\Lab12\obj\Debug\Lab12.csproj.CoreCompileInputs.cache
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\Lab12.exe.config
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\Lab12.exe
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\Lab12.pdb
+D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\System.Shim.dll
+D:\Уник\Лабы\ООП\Lab12\Lab12\obj\Debug\Lab12.csproj.Up2Date
+D:\Уник\Лабы\ООП\Lab12\Lab12\obj\Debug\Lab12.exe
+D:\Уник\Лабы\ООП\Lab12\Lab12\obj\Debug\Lab12.pdb
+D:\Уник\Лабы\ООП\Lab12\Lab12\obj\Debug\Lab12.exe.config

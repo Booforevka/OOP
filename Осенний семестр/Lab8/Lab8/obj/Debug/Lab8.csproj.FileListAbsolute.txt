@@ -1,0 +1,8 @@
+D:\Уник\Лабы\ООП\Lab8\Lab8\bin\Debug\Lab8.exe.config
+D:\Уник\Лабы\ООП\Lab8\Lab8\bin\Debug\Lab8.exe
+D:\Уник\Лабы\ООП\Lab8\Lab8\bin\Debug\Lab8.pdb
+D:\Уник\Лабы\ООП\Lab8\Lab8\obj\Debug\Lab8.csproj.AssemblyReference.cache
+D:\Уник\Лабы\ООП\Lab8\Lab8\obj\Debug\Lab8.csproj.CoreCompileInputs.cache
+D:\Уник\Лабы\ООП\Lab8\Lab8\obj\Debug\Lab8.exe
+D:\Уник\Лабы\ООП\Lab8\Lab8\obj\Debug\Lab8.pdb
+D:\Уник\Лабы\ООП\Lab8\Lab8\obj\Debug\Lab8.exe.config

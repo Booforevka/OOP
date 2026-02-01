@@ -1,0 +1,59 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041E\u041E\u041F\\Lab15\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0789AFF3-276F-4FDD-BD63-889510FBE621}|Lab15\\Lab15.csproj|d:\\\u0443\u043D\u0438\u043A\\\u043B\u0430\u0431\u044B\\\u043E\u043E\u043F\\lab15\\lab15\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0789AFF3-276F-4FDD-BD63-889510FBE621}|Lab15\\Lab15.csproj|solutionrelative:lab15\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Lab15||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab15",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041E\u041E\u041F\\Lab15\\Lab15\\Lab15.csproj",
+              "RelativeDocumentMoniker": "Lab15\\Lab15.csproj",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041E\u041E\u041F\\Lab15\\Lab15\\Lab15.csproj",
+              "RelativeToolTip": "Lab15\\Lab15.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-16T15:44:54.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041E\u041E\u041F\\Lab15\\Lab15\\Program.cs",
+              "RelativeDocumentMoniker": "Lab15\\Program.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041E\u041E\u041F\\Lab15\\Lab15\\Program.cs",
+              "RelativeToolTip": "Lab15\\Program.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAuwBoBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T11:07:03.142Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

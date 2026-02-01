@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Express xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Manufacturer="Alstom" Year="2022" MaxSpeed="250">
+  <TrainNumber>777</TrainNumber>
+  <LocomotivePower>8000</LocomotivePower>
+  <Wagons>
+    <Wagon>
+      <Capacity>70</Capacity>
+      <WagonType>Бизнес</WagonType>
+      <WagonNumber>1</WagonNumber>
+    </Wagon>
+    <Wagon>
+      <Capacity>65</Capacity>
+      <WagonType>Эконом</WagonType>
+      <WagonNumber>2</WagonNumber>
+    </Wagon>
+  </Wagons>
+  <HasWifi>true</HasWifi>
+  <HasRestaurant>true</HasRestaurant>
+  <Route>Минск-Москва</Route>
+</Express>

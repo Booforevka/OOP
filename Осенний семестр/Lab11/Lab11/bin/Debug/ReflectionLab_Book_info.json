@@ -1,0 +1,26 @@
+{
+  "ClassName": "ReflectionLab.Book",
+  "AssemblyName": "Lab11",
+  "HasPublicConstructors": true,
+  "PublicMethods": [
+    "String get_Author()",
+    "Void set_Author(String value)",
+    "Int32 get_Pages()",
+    "Void set_Pages(Int32 value)",
+    "Decimal get_Price()",
+    "Void set_Price(Decimal value)",
+    "Void Read()",
+    "Int32 CalculateReadingTime(Int32 pagesPerHour)",
+    "Boolean Equals(Object obj)",
+    "Int32 GetHashCode()",
+    "Type GetType()",
+    "String ToString()"
+  ],
+  "FieldsAndProperties": [
+    "Field: String Title",
+    "Property: String Author",
+    "Property: Int32 Pages",
+    "Property: Decimal Price"
+  ],
+  "Interfaces": []
+}

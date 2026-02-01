@@ -1,0 +1,10 @@
+﻿[2025-11-27 11:17:25] DISK_INFO | Просмотр информации о диске C:\
+[2025-11-27 11:17:25] DISK_INFO | Просмотр информации о диске D:\
+[2025-11-27 11:17:25] FILE_INFO | Просмотр информации о файле: test_file.txt
+[2025-11-27 11:17:25] DIR_INFO | Просмотр информации о директории: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+[2025-11-27 11:17:25] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect
+[2025-11-27 11:17:25] CREATE_FILE | Создан файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:17:25] COPY_FILE | Создана копия: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_copy.txt
+[2025-11-27 11:17:25] RENAME_FILE | Файл переименован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt
+[2025-11-27 11:17:25] DELETE_FILE | Удален файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:17:25] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles

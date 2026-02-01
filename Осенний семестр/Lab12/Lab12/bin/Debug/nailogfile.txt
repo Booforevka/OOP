@@ -1,0 +1,179 @@
+﻿[2025-11-27 11:17:25] DISK_INFO | Просмотр информации о диске C:\
+[2025-11-27 11:17:25] DISK_INFO | Просмотр информации о диске D:\
+[2025-11-27 11:17:25] FILE_INFO | Просмотр информации о файле: test_file.txt
+[2025-11-27 11:17:25] DIR_INFO | Просмотр информации о директории: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+[2025-11-27 11:17:25] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect
+[2025-11-27 11:17:25] CREATE_FILE | Создан файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:17:25] COPY_FILE | Создана копия: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_copy.txt
+[2025-11-27 11:17:25] RENAME_FILE | Файл переименован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt
+[2025-11-27 11:17:25] DELETE_FILE | Удален файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:17:25] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles
+[2025-11-27 11:17:25] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:17:25] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:17:25] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:17:25] MOVE_DIR | Директория перемещена: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles
+[2025-11-27 11:17:25] ERROR | Ошибка в ArchiveDirectory: Не удалось загрузить файл или сборку "System.IO.Compression, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null" либо одну из их зависимостей. Не удается найти указанный файл.
+[2025-11-27 11:35:18] DISK_INFO | Просмотр информации о диске C:\
+[2025-11-27 11:35:18] DISK_INFO | Просмотр информации о диске D:\
+[2025-11-27 11:35:18] FILE_INFO | Просмотр информации о файле: test_file.txt
+[2025-11-27 11:35:18] DIR_INFO | Просмотр информации о директории: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+[2025-11-27 11:35:18] CREATE_FILE | Создан файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:35:18] COPY_FILE | Создана копия: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_copy.txt
+[2025-11-27 11:35:18] RENAME_FILE | Файл переименован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt
+[2025-11-27 11:35:18] DELETE_FILE | Удален файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:35:18] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles
+[2025-11-27 11:35:18] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:35:18] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:35:18] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:35:18] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:35:18] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:35:18] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:35:18] MOVE_DIR | Директория перемещена: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles
+[2025-11-27 11:35:18] ERROR | Ошибка в ArchiveDirectory: Не удалось загрузить файл или сборку "System.IO.Compression, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null" либо одну из их зависимостей. Не удается найти указанный файл.
+[2025-11-27 11:35:57] DISK_INFO | Просмотр информации о диске C:\
+[2025-11-27 11:35:57] DISK_INFO | Просмотр информации о диске D:\
+[2025-11-27 11:35:57] FILE_INFO | Просмотр информации о файле: test_file.txt
+[2025-11-27 11:35:57] DIR_INFO | Просмотр информации о директории: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+[2025-11-27 11:35:57] CREATE_FILE | Создан файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:35:57] COPY_FILE | Создана копия: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_copy.txt
+[2025-11-27 11:35:57] RENAME_FILE | Файл переименован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt
+[2025-11-27 11:35:57] DELETE_FILE | Удален файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:35:57] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles
+[2025-11-27 11:35:57] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:35:57] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:35:57] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:35:57] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:35:57] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:35:57] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:35:57] MOVE_DIR | Директория перемещена: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles
+[2025-11-27 11:35:57] ERROR | Ошибка в ArchiveDirectory: Не удалось загрузить файл или сборку "System.IO.Compression, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null" либо одну из их зависимостей. Не удается найти указанный файл.
+[2025-11-27 11:38:09] DISK_INFO | Просмотр информации о диске C:\
+[2025-11-27 11:38:09] DISK_INFO | Просмотр информации о диске D:\
+[2025-11-27 11:38:09] FILE_INFO | Просмотр информации о файле: test_file.txt
+[2025-11-27 11:38:09] DIR_INFO | Просмотр информации о директории: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+[2025-11-27 11:38:09] CREATE_FILE | Создан файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:38:09] COPY_FILE | Создана копия: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_copy.txt
+[2025-11-27 11:38:09] RENAME_FILE | Файл переименован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt
+[2025-11-27 11:38:09] DELETE_FILE | Удален файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:38:09] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles
+[2025-11-27 11:38:09] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:38:09] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:38:09] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:38:09] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:38:09] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:38:09] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:38:09] MOVE_DIR | Директория перемещена: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles
+[2025-11-27 11:39:36] ERROR | Ошибка в ArchiveDirectory: Не удалось загрузить файл или сборку "System.IO.Compression, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null" либо одну из их зависимостей. Не удается найти указанный файл.
+[2025-11-27 11:43:36] DISK_INFO | Просмотр информации о диске C:\
+[2025-11-27 11:43:36] DISK_INFO | Просмотр информации о диске D:\
+[2025-11-27 11:43:36] FILE_INFO | Просмотр информации о файле: test_file.txt
+[2025-11-27 11:43:36] DIR_INFO | Просмотр информации о директории: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+[2025-11-27 11:43:36] CREATE_FILE | Создан файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:43:36] COPY_FILE | Создана копия: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_copy.txt
+[2025-11-27 11:43:36] RENAME_FILE | Файл переименован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt
+[2025-11-27 11:43:36] DELETE_FILE | Удален файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:43:36] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles
+[2025-11-27 11:43:36] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:43:36] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:43:36] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:43:36] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:43:36] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:43:36] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:43:36] MOVE_DIR | Директория перемещена: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles
+[2025-11-27 11:44:11] DISK_INFO | Просмотр информации о диске C:\
+[2025-11-27 11:44:11] DISK_INFO | Просмотр информации о диске D:\
+[2025-11-27 11:44:11] FILE_INFO | Просмотр информации о файле: test_file.txt
+[2025-11-27 11:44:11] DIR_INFO | Просмотр информации о директории: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+[2025-11-27 11:44:11] CREATE_FILE | Создан файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:44:11] COPY_FILE | Создана копия: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_copy.txt
+[2025-11-27 11:44:11] RENAME_FILE | Файл переименован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt
+[2025-11-27 11:44:11] DELETE_FILE | Удален файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:44:11] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles
+[2025-11-27 11:44:11] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:44:11] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:44:11] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:44:11] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:44:11] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:44:11] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:44:11] MOVE_DIR | Директория перемещена: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles
+[2025-11-27 11:49:37] DISK_INFO | Просмотр информации о диске C:\
+[2025-11-27 11:49:37] DISK_INFO | Просмотр информации о диске D:\
+[2025-11-27 11:49:37] FILE_INFO | Просмотр информации о файле: test_file.txt
+[2025-11-27 11:49:37] DIR_INFO | Просмотр информации о директории: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+[2025-11-27 11:49:37] CREATE_FILE | Создан файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:49:37] COPY_FILE | Создана копия: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_copy.txt
+[2025-11-27 11:49:37] RENAME_FILE | Файл переименован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt
+[2025-11-27 11:49:37] DELETE_FILE | Удален файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:49:37] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles
+[2025-11-27 11:49:37] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:49:37] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:49:37] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:49:37] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:49:37] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:49:37] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:49:37] MOVE_DIR | Директория перемещена: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles
+[2025-11-27 11:49:37] CREATE_ARCHIVE | Создан архив: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive.zip
+[2025-11-27 11:49:38] EXTRACT_ARCHIVE | Архив разархивирован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted
+[2025-11-27 11:52:40] DISK_INFO | Просмотр информации о диске C:\
+[2025-11-27 11:52:40] DISK_INFO | Просмотр информации о диске D:\
+[2025-11-27 11:52:40] FILE_INFO | Просмотр информации о файле: test_file.txt
+[2025-11-27 11:52:40] DIR_INFO | Просмотр информации о директории: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+[2025-11-27 11:52:40] CREATE_FILE | Создан файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:52:40] COPY_FILE | Создана копия: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_copy.txt
+[2025-11-27 11:52:40] RENAME_FILE | Файл переименован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt
+[2025-11-27 11:52:40] DELETE_FILE | Удален файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:52:40] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles
+[2025-11-27 11:52:40] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:52:40] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:52:40] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:52:40] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:52:40] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:52:40] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:52:40] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:52:40] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:52:40] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:52:40] MOVE_DIR | Директория перемещена: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles
+[2025-11-27 11:52:40] CREATE_ARCHIVE | Создан архив: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive.zip
+[2025-11-27 11:52:40] EXTRACT_ARCHIVE | Архив разархивирован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted
+[2025-11-27 11:56:21] DISK_INFO | Просмотр информации о диске C:\
+[2025-11-27 11:56:21] DISK_INFO | Просмотр информации о диске D:\
+[2025-11-27 11:56:21] FILE_INFO | Просмотр информации о файле: test_file.txt
+[2025-11-27 11:56:21] DIR_INFO | Просмотр информации о директории: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+[2025-11-27 11:56:21] CREATE_FILE | Создан файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:56:21] COPY_FILE | Создана копия: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_copy.txt
+[2025-11-27 11:56:21] RENAME_FILE | Файл переименован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt
+[2025-11-27 11:56:21] DELETE_FILE | Удален файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:56:21] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles
+[2025-11-27 11:56:21] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:56:21] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:56:21] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:56:21] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:56:21] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:56:21] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:56:21] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:56:21] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:56:21] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:56:21] MOVE_DIR | Директория перемещена: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles
+[2025-11-27 11:56:21] CREATE_ARCHIVE | Создан архив: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive.zip
+[2025-11-27 11:56:21] EXTRACT_ARCHIVE | Архив разархивирован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted
+[2025-11-27 11:56:33] DISK_INFO | Просмотр информации о диске C:\
+[2025-11-27 11:56:33] DISK_INFO | Просмотр информации о диске D:\
+[2025-11-27 11:56:33] FILE_INFO | Просмотр информации о файле: test_file.txt
+[2025-11-27 11:56:33] DIR_INFO | Просмотр информации о директории: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug
+[2025-11-27 11:56:33] CREATE_FILE | Создан файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:56:33] COPY_FILE | Создана копия: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_copy.txt
+[2025-11-27 11:56:33] RENAME_FILE | Файл переименован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt
+[2025-11-27 11:56:33] DELETE_FILE | Удален файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo.txt
+[2025-11-27 11:56:33] CREATE_DIR | Создана директория: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles
+[2025-11-27 11:56:33] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:56:33] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:56:33] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:56:33] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:56:33] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:56:33] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:56:33] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\naidirinfo_renamed.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\naidirinfo_renamed.txt
+[2025-11-27 11:56:33] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\nailogfile.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\nailogfile.txt
+[2025-11-27 11:56:33] COPY_FILE | Скопирован файл: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles\test_file.txt -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles\test_file.txt
+[2025-11-27 11:56:33] MOVE_DIR | Директория перемещена: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFiles -> D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIInspect\NAIFiles
+[2025-11-27 11:56:33] CREATE_ARCHIVE | Создан архив: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive.zip
+[2025-11-27 11:56:33] EXTRACT_ARCHIVE | Архив разархивирован в: D:\Уник\Лабы\ООП\Lab12\Lab12\bin\Debug\NAIFilesArchive_extracted

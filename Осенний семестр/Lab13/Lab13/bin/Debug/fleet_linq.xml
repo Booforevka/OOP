@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<TransportFleet>
+  <Train Id="T001" Type="Express">
+    <Manufacturer>Siemens</Manufacturer>
+    <Year>2023</Year>
+    <MaxSpeed>300</MaxSpeed>
+    <Route>Moscow-StPetersburg</Route>
+    <Wagons>
+      <Wagon Number="1">
+        <Type>Business</Type>
+        <Capacity>50</Capacity>
+      </Wagon>
+      <Wagon Number="2">
+        <Type>Economy</Type>
+        <Capacity>80</Capacity>
+      </Wagon>
+    </Wagons>
+  </Train>
+  <Train Id="T002" Type="Regional">
+    <Manufacturer>Alstom</Manufacturer>
+    <Year>2020</Year>
+    <MaxSpeed>160</MaxSpeed>
+    <Route>Minsk-Brest</Route>
+  </Train>
+</TransportFleet>

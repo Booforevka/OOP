@@ -1,0 +1,11 @@
+D:\Уник\Лабы\ООП\Lab2\Lab2\obj\Debug\Lab2.csproj.AssemblyReference.cache
+D:\Уник\Лабы\ООП\Lab2\Lab2\obj\Debug\Lab2.csproj.CoreCompileInputs.cache
+D:\Уник\Лабы\ООП\Lab2\Lab2\bin\Debug\Lab2.exe.config
+D:\Уник\Лабы\ООП\Lab2\Lab2\bin\Debug\Lab2.exe
+D:\Уник\Лабы\ООП\Lab2\Lab2\bin\Debug\Lab2.pdb
+D:\Уник\Лабы\ООП\Lab2\Lab2\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\Уник\Лабы\ООП\Lab2\Lab2\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\Уник\Лабы\ООП\Lab2\Lab2\obj\Debug\Lab2.csproj.Up2Date
+D:\Уник\Лабы\ООП\Lab2\Lab2\obj\Debug\Lab2.exe
+D:\Уник\Лабы\ООП\Lab2\Lab2\obj\Debug\Lab2.pdb
+D:\Уник\Лабы\ООП\Lab2\Lab2\obj\Debug\Lab2.exe.config

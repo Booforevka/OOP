@@ -1,0 +1,8 @@
+D:\Уник\Лабы\ООП\Lab6\Lab6\bin\Release\Lab6.exe.config
+D:\Уник\Лабы\ООП\Lab6\Lab6\bin\Release\Lab6.exe
+D:\Уник\Лабы\ООП\Lab6\Lab6\bin\Release\Lab6.pdb
+D:\Уник\Лабы\ООП\Lab6\Lab6\obj\Release\Lab6.csproj.AssemblyReference.cache
+D:\Уник\Лабы\ООП\Lab6\Lab6\obj\Release\Lab6.csproj.CoreCompileInputs.cache
+D:\Уник\Лабы\ООП\Lab6\Lab6\obj\Release\Lab6.exe
+D:\Уник\Лабы\ООП\Lab6\Lab6\obj\Release\Lab6.pdb
+D:\Уник\Лабы\ООП\Lab6\Lab6\obj\Release\Lab6.exe.config

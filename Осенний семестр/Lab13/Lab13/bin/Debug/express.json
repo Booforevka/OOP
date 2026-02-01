@@ -1,0 +1,22 @@
+{
+  "HasWifi": true,
+  "HasRestaurant": true,
+  "Route": "\u041C\u0438\u043D\u0441\u043A-\u041C\u043E\u0441\u043A\u0432\u0430",
+  "TrainNumber": "777",
+  "LocomotivePower": 8000,
+  "Wagons": [
+    {
+      "Capacity": 70,
+      "WagonType": "\u0411\u0438\u0437\u043D\u0435\u0441",
+      "WagonNumber": 1
+    },
+    {
+      "Capacity": 65,
+      "WagonType": "\u042D\u043A\u043E\u043D\u043E\u043C",
+      "WagonNumber": 2
+    }
+  ],
+  "Manufacturer": "Alstom",
+  "Year": 2022,
+  "MaxSpeed": 250
+}
